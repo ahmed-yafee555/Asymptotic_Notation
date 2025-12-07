@@ -1,0 +1,13 @@
+def bigO_one(n):
+    iteration = 0
+    print(f"The sum upto number entered by the user is :")
+    sum = n*(n+1)/2
+    iteration += 1
+    
+    print(f"Total number of iteration is = {iteration} and the is =  {sum}.")
+    
+bigO_one(5)
+bigO_one(500)
+bigO_one(50000000)
+
+print("So as the iteration sount always remains constant  so the time complexity of this algo is constant: O(1)")
